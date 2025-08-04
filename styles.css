@@ -1,0 +1,53 @@
+body{
+  margin=0;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', 'Arial';
+  line-height:1.6;
+  background-color: #f8f8;
+  color: #333;
+}
+/*Container for Centering and Max width*/
+.container{
+  max-width: 1200px;
+  margin:0 auto;/*center the container horizantally*/
+  background-color: yellow;
+  box-shadow: 0 0 15px rgba(0,0,00.05);
+}
+/*Navigation Bar Styling*/
+.main-nav{
+  background-color: #333;
+  color: white;
+  padding:1rem 20px;
+  display:flex; /*use Flexbox for navigation items*/
+  justify-content: space-between;/*space out logo and links*/
+  align-items: center;/*Vertically align items*/
+  position: sticky;/*Make nav stick to top when scrolling*/
+  top:0;
+  z-index:1000;/*Ensures nav is above other content8*/
+}
+.main-nav .logo{
+  font-family: Georiga, 'Times New Roman', Times, serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #4CAF59;
+  text-direction: none;
+}
+.main-nav ul{
+  list-style: none;
+  margin:0;
+  padding:0;
+  display: flex;
+}
+.main-nav ul li{
+  margin-left:25px;
+}
+.main-nav ul li a{
+  color:white;
+  text-direction:none;
+  font-weight: bold;
+  padding:5px 0;
+  transition:color 0.3s ease, border-bota 0.3s ease;
+}
+.main-nav ul li a:hover{
+    color: #4CAF59;
+    border-bottom: 2px solid #2f46b7;
+}	
